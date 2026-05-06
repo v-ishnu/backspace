@@ -1,4 +1,5 @@
 "use client";
+import SponsorTitleLogo from "./SponsorTitle";
 
 const SPEAKERS = [
   { name: "Arun Sharma", title: "Chief Digital Officer", company: "State Bank of India", initials: "AS", color: "#001E6C" },
@@ -211,7 +212,13 @@ export default function SpeakersSection() {
             Get Speaker Updates →
           </a>
         </div>
+
+        <div className="reveal">
+          <SponsorTitleLogo />
+        </div>
+
       </div>
+      
     </section>
   );
 }

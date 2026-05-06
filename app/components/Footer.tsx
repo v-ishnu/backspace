@@ -122,12 +122,12 @@ export default function Footer() {
 
             <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "20px" }}>
               <img
-                src="/logo/aarambh-Photoroom.png"
+                src="/logo/eventwallah.jpeg"
                 alt="Aarambh"
                 style={{ width: "200px", height: "80px", borderRadius: "11px", backgroundColor: "white", objectFit: "contain", padding: "8px" }}
               />
               <img
-                src="/logo/founderConnect.png"
+                src="/logo/planb.jpeg"
                 alt="Founder Connect"
                 style={{ width: "200px", height: "80px", borderRadius: "11px", backgroundColor: "white", objectFit: "cover" }}
               />
