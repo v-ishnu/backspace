@@ -94,7 +94,7 @@ function SponsorCard({ sponsor, index }: { sponsor: (typeof sponsors)[0]; index:
             alt={sponsor.name}
             fill
             style={{
-              objectFit: sponsor.objectFit,
+              objectFit: sponsor.objectFit as any,
             //   padding: "10px",
             }}
           />
