@@ -4,9 +4,9 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const sponsors = [
-  { name: "Founder Connect", tier: "Delegation", logo: "/sponsor/founderConnect.png", objectFit: `contain` },
+  { name: "Founder Connect", tier: "Delegate", logo: "/sponsor/founderConnect.png", objectFit: `contain` },
   { name: "Aarambh", tier: "Networking", logo: "/sponsor/aarambh-Photoroom.png", objectFit: `contain` },
-//   { name: "RazorPay", tier: "Gold", logo: "RZP", bg: "#FF5B00", color: "#fff" },
+  { name: "Tkthive", tier: "Ticketing", logo: "/sponsor/tkthive.png", objectFit: `contain`, color: "#fff" },
 //   { name: "Sequoia Capital", tier: "Silver", logo: "SEQ", bg: "#001E6C", color: "#fff" },
 //   { name: "ICICI Bank", tier: "Silver", logo: "ICICI", bg: "#FF5B00", color: "#fff" },
 //   { name: "Kotak Mahindra", tier: "Bronze", logo: "KMB", bg: "#c8102e", color: "#fff" },
@@ -14,7 +14,7 @@ const sponsors = [
 ];
 
 const tierConfig: Record<string, { badgeBg: string; badgeText: string; badgeBorder: string }> = {
-  Delegation: {
+  Delegate: {
     badgeBg: "rgba(0,30,108,0.08)",
     badgeText: "#001E6C",
     badgeBorder: "rgba(0,30,108,0.2)",
@@ -24,7 +24,7 @@ const tierConfig: Record<string, { badgeBg: string; badgeText: string; badgeBord
     badgeText: "#FF5B00",
     badgeBorder: "rgba(255,91,0,0.25)",
   },
-  Gold: {
+  Ticketing: {
     badgeBg: "rgba(255,91,0,0.08)",
     badgeText: "#FF5B00",
     badgeBorder: "rgba(255,91,0,0.25)",

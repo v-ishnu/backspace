@@ -154,7 +154,9 @@ export default function RegistrationSection() {
           style={{ display: "flex", gap: "16px", justifyContent: "center", flexWrap: "wrap" }}
         >
           <a
-            href=""
+            href="https://www.tkthive.com/events/bankspace-india-2026-2026-06-05"
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn-primary"
             style={{ fontSize: "17px", padding: "18px 48px" }}
           >
